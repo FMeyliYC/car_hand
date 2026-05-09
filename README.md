@@ -1,4 +1,5 @@
-# Antigravity - Módulo de Control por Gestos (Visión Computacional y ESP32)
+<<<<<<< HEAD
+# Módulo de Control por Gestos (Visión Computacional y ESP32)
 
 Este repositorio contiene el código fuente para el sistema de control remoto vehicular del proyecto **Antigravity**. El sistema permite manejar un vehículo tracción por orugas/llantas independientes mediante gestos de la mano capturados por una cámara web, enviando comandos en tiempo real a un ESP32 a través de una red WiFi (TCP/IP).
 
@@ -95,3 +96,6 @@ python control.py
   * En movimiento: Desplazar la mano a los lados reduce progresivamente (del 50% al 80%) la velocidad de la llanta interior para un giro suave.
   * Detenido: Desplazar la mano a los lados con el puño cerrado inicia un giro sobre su propio eje (estilo tanque).
 * **⚠️ Sistema "Hombre Muerto" (Failsafe):** Si el sistema deja de detectar la mano, frenará los motores progresivamente durante 2 segundos. Si no recupera la señal en ese tiempo, cortará por completo la energía a los motores por seguridad.
+=======
+# car_hand
+>>>>>>> aeebbeb477c1158e74e672c5d0198fdd55c7338c
